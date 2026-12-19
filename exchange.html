@@ -1,0 +1,11 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Token · MarketingOS</title></head><body style="font-family:system-ui;max-width:640px;margin:40px auto">
+<h1>MarketingOS · canje de token</h1>
+<form id="f" method="POST" action="https://open.tiktokapis.com/v2/oauth/token/" enctype="application/x-www-form-urlencoded">
+<label>client_key <input name="client_key" id="ck" value="sbawv5npd7jaafp82x" size="40"></label><br><br>
+<label>client_secret <input name="client_secret" id="cs" type="password" size="40"></label><br><br>
+<label>code <input name="code" id="code" size="60"></label><br><br>
+<input type="hidden" name="grant_type" value="authorization_code">
+<input type="hidden" name="redirect_uri" value="https://lautaroavenda4-glitch.github.io/callback.html">
+<button type="submit">Canjear</button></form>
+<script>const p=new URLSearchParams(location.search);if(p.get('code'))document.getElementById('code').value=p.get('code');if(p.get('ck'))document.getElementById('ck').value=p.get('ck');</script>
+</body></html>
